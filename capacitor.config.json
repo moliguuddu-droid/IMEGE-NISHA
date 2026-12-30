@@ -1,0 +1,8 @@
+{
+  "appId": "com.image.nisha142",
+  "appName": "IMAGE NISHA",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
